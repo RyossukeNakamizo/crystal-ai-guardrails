@@ -1,14 +1,14 @@
-# Crystal AI Guardrails – 面接用MVP実装
+# AI Guardrails – 面接用MVP実装
 
 ## 1. 概要
 
-Crystal AI Guardrails は、Azure OpenAI（gpt-4.1-mini）を利用し「安全」「実用」「スケール」を両立させる生成AI基盤の MVP として設計・実装したガードレールシステムです。
+AI Guardrails は、Azure OpenAI（gpt-4.1-mini）を利用し「安全」「実用」「スケール」を両立させる生成AI基盤の MVP として設計・実装したガードレールシステムです。
 
 個人アカウントの制約下でも安定して動作する構成を採用し、企業導入を想定したガードレールの**第一段階（DefaultV2ベース）**を実装しています。
 
 **実装期間**: 約2時間  
 **デモ時間**: 5分  
-**対象**: SoftBank × OpenAI「Crystal AI」プロジェクト面接
+**対象**: SoftBank × OpenAI プロジェクト面接
 
 ---
 
@@ -159,7 +159,7 @@ curl -X POST http://127.0.0.1:60334/chat \
 
 - 利用者の意図を明確化し誤検知防止
 - 7R のうち「Risk Control」を中心に設計
-- Crystal AI 向け構造化回答フォーマット（必要に応じ拡張可能）
+- 構造化回答フォーマット（必要に応じ拡張可能）
 
 ---
 
@@ -241,7 +241,7 @@ curl -X POST http://127.0.0.1:60334/chat \
 
 ## 8. プロジェクト構成
 ```
-crystal-ai-guardrails/
+ai-guardrails/
 ├── .env                      # 環境変数（GitHubにはコミットしない）
 ├── README.md                 # このファイル
 ├── guardrails_simple.py      # 基本Guardrailsテスト
@@ -326,5 +326,5 @@ crystal-ai-guardrails/
 
 **Ryo Nakamizo（中溝良介）**  
 AI Technical Program Manager  
-目標：SoftBank × OpenAI「Crystal AI」プロジェクト  
+目標：SoftBank × OpenAI プロジェクト  
 実装日：2025年11月17-18日
