@@ -1,1 +1,1 @@
-cd /Users/ryosukenakamizo/Documents/Cursor/crystal && source venv/bin/activate && # API key removed for security && # Endpoint removed for security && export AZURE_OPENAI_DEPLOYMENT="gpt-4.1-mini" && python3 -m uvicorn fastapi_app:app --reload --port 8000
+cd /Users/ryosukenakamizo/Documents/Cursor/crystal && source venv/bin/activate && python3 -m uvicorn fastapi_app:app --reload --port 8000
